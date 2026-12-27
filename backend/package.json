@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "jest",
-    "test:integration": "jest --testPathPatterns=src/integration-tests",
+    "test:integration": "jest --config jest.integration.config.js",
     "build": "tsc --build",
     "start": "./dist/index.js",
     "dev": "nodemon ./src/index.ts"
